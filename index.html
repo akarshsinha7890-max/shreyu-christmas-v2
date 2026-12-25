@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas Shreyu</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:#fff8f0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at top,#315b4b 0%,#173c35 48%,#102821 100%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#fff 1px,transparent 1.5px);background-size:70px 70px,110px 110px;background-position:0 0,35px 45px;animation:drift 18s linear infinite}
+@keyframes drift{to{background-position:0 700px,35px 745px}}
+.card{position:relative;width:min(100%,540px);padding:38px 28px;border:1px solid rgba(255,255,255,.35);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.07));box-shadow:0 24px 70px rgba(0,0,0,.35);backdrop-filter:blur(8px);text-align:center}
+.lights{letter-spacing:8px;font-size:22px;margin-bottom:12px}
+.small{color:#f5d8b4;letter-spacing:3px;text-transform:uppercase;font:11px Arial,sans-serif}
+h1{font-size:clamp(34px,8vw,49px);line-height:1.05;margin:14px 0;color:#ffe7c5}
+.subtitle{font:14px Arial,sans-serif;color:#e8e0d4}
+.ornament{font-size:42px;margin:20px 0 8px}
+button{border:0;border-radius:999px;padding:14px 24px;margin-top:22px;background:#f2d2a8;color:#243b30;font:bold 14px Arial,sans-serif;cursor:pointer;box-shadow:0 7px 18px rgba(0,0,0,.2)}
+#inside{display:none;margin-top:26px;animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.wish{font:17px/1.7 Georgia,serif;color:#fff3e5}
+.note{margin:22px 0;padding:20px 17px;border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25);font:15px/1.8 Arial,sans-serif;color:#f6e9dc}
+.sign{color:#f5d8b4;font:italic 16px Georgia,serif}
+.music{margin:18px auto 0;width:min(100%,300px)}
+.music iframe{width:100%;height:170px;border:0;border-radius:14px}
+.foot{margin-top:22px;color:#e5d2bd;font:12px Arial,sans-serif}
+</style>
+</head>
+<body>
+<div class="snow"></div>
+<main class="card">
+<div class="lights">✦ ✧ ✦ ✧ ✦</div>
+<div class="small">A little Christmas surprise</div>
+<div class="ornament">🎄</div>
+<h1>Merry Christmas<br>Shreyu</h1>
+<p class="subtitle">A little surprise made just for you ♡</p>
+<button id="openBtn" type="button">Open your Christmas card ✨</button>
+<section id="inside">
+<p class="small">A little Christmas wish</p>
+<p class="wish">May this Christmas bring you everything youve been wishing for and make you smile a little extra today 🤍✨</p>
+<div class="note">
+Shreyuuu, its been 2 years of our friendship since yesterday and honestly I still cant believe how lucky I got to have a friend like you 😭<br><br>
+Youre still my best friend and genuinely someone I never imagined I would find. I never thought a person could become such an important part of my everyday life just by being themselves<br><br>
+I hope we keep making memories together and stay this childish and dramatic forever 😭🤍
+</div>
+<p class="wish">Merry Christmas once again, Shreyu ♡</p>
+<p class="sign">From your favourite human 🤍</p>
+<div class="music">
+<p class="subtitle">🎵 Your Christmas song</p>
+<iframe id="song" title="Christmas song from YouTube" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p class="subtitle">If your browser blocks autoplay, tap play once 💗</p>
+</div>
+</section>
+<div class="foot">Made with a little extra Christmas magic ✨</div>
+</main>
+<script>
+document.getElementById('openBtn').addEventListener('click', function () {
+  document.getElementById('inside').style.display = 'block';
+  this.style.display = 'none';
+  document.getElementById('song').src = 'https://www.youtube-nocookie.com/embed/LLU920Zw9fo?autoplay=1&playsinline=1';
+  document.getElementById('inside').scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+</script>
+</body>
+</html>
